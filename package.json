@@ -2,6 +2,14 @@
   "name": "local-client-prospector-skill",
   "version": "0.1.0",
   "description": "Codex skill for assisted local business prospecting and lead qualification.",
+  "homepage": "https://github.com/Kappaemme-git/local-client-prospector-skill#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kappaemme-git/local-client-prospector-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kappaemme-git/local-client-prospector-skill/issues"
+  },
   "bin": {
     "local-client-prospector-skill": "bin/install.js"
   },
