@@ -1,7 +1,7 @@
 {
   "name": "local-client-prospector-skill",
   "version": "0.1.0",
-  "description": "Codex skill for assisted local business prospecting and lead qualification.",
+  "description": "Skill for assisted local business prospecting and lead qualification. Compatible with Claude and Codex.",
   "homepage": "https://github.com/Kappaemme-git/local-client-prospector-skill#readme",
   "repository": {
     "type": "git",
@@ -22,6 +22,8 @@
     "local-client-prospector"
   ],
   "keywords": [
+    "claude",
+    "claude-skill",
     "codex",
     "skill",
     "local-business",
