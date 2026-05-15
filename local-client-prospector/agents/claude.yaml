@@ -1,0 +1,13 @@
+interface:
+  display_name: "Local Client Prospector"
+  short_description: "Find local businesses that may need a website"
+  brand_color: "#2563EB"
+  default_prompt: "Find potential website clients within 20 km of my area using the local-client-prospector skill and return the lead sheet in chat."
+
+policy:
+  allow_implicit_invocation: true
+
+tools:
+  recommended:
+    - WebSearch
+    - WebFetch
